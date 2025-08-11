@@ -21,7 +21,62 @@ body{
     justify-content: center;
     margin-top: 35px;
 }
-.header a{
+ a{
     color: aquamarine;
     font-size: 16px;
+}
+
+.video-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    margin-top: 25px;
+}
+.video-container video{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.guide{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.guide .head{
+    font-weight: 300;
+    font-size: 42px;
+    color: white;
+}
+
+.guide .head2{
+    
+    font-size: 21px;
+    color: grey;
+    margin-top: 25px;
+}
+
+.image-container{
+    margin-top: 20px;
+}
+.head3{
+     font-weight: 300;
+    font-size: 42px;
+    color: white;
+    margin-top: 25px;
+}
+
+.footer{
+    color: white;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    margin-right: 5px;
+    text-align: right;
+    color: gray;
+    font-size: 21px;
 }
